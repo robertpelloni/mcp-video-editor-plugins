@@ -1,0 +1,60 @@
+[submodule "base"]
+	path = base
+	url = https://github.com/kajisho5/ffmpeg-skill.git
+[submodule "reference/mcp-video-editor"]
+	path = reference/mcp-video-editor
+	url = https://github.com/AISEO-VirtualabDigital/mcp-video-editor.git
+[submodule "reference/capcut-ai-editor"]
+	path = reference/capcut-ai-editor
+	url = https://github.com/mrbuslov/capcut-ai-editor.git
+[submodule "reference/editor"]
+	path = reference/editor
+	url = https://github.com/MakeMyClip/editor.git
+[submodule "reference/awesome-ai-video-editing"]
+	path = reference/awesome-ai-video-editing
+	url = https://github.com/ABO3SKRALMASAOODI/awesome-ai-video-editing.git
+[submodule "reference/opencut-mcp"]
+	path = reference/opencut-mcp
+	url = https://github.com/kenimo49/opencut-mcp.git
+[submodule "reference/oh-my-cassette"]
+	path = reference/oh-my-cassette
+	url = https://github.com/Cassette-Editor/oh-my-cassette.git
+[submodule "reference/cutlass"]
+	path = reference/cutlass
+	url = https://github.com/1mrnewton/cutlass.git
+[submodule "reference/markdown_video"]
+	path = reference/markdown_video
+	url = https://github.com/Avik-creator/markdown_video.git
+[submodule "reference/agent-plugin"]
+	path = reference/agent-plugin
+	url = https://github.com/ChatCut-Inc/agent-plugin.git
+[submodule "reference/OpenEdit"]
+	path = reference/OpenEdit
+	url = https://github.com/AH64-dll/OpenEdit.git
+[submodule "reference/BashCut"]
+	path = reference/BashCut
+	url = https://github.com/dongnguyenvie/BashCut.git
+[submodule "reference/rigby2d"]
+	path = reference/rigby2d
+	url = https://github.com/jaisurya-dev-art/rigby2d.git
+[submodule "reference/frontstage"]
+	path = reference/frontstage
+	url = https://github.com/x777/frontstage.git
+[submodule "reference/gmclip-video"]
+	path = reference/gmclip-video
+	url = https://github.com/aj47/gmclip-video.git
+[submodule "reference/ai-video-editor"]
+	path = reference/ai-video-editor
+	url = https://github.com/timkulbaev/ai-video-editor.git
+[submodule "reference/mcp-video-editor-go"]
+	path = reference/mcp-video-editor-go
+	url = https://github.com/chandler767/mcp-video-editor.git
+[submodule "reference/kerf"]
+	path = reference/kerf
+	url = https://github.com/OrellBuehler/kerf.git
+[submodule "reference/CutVoke"]
+	path = reference/CutVoke
+	url = https://github.com/frankShan001/CutVoke.git
+[submodule "reference/FilmoraMCP-Server"]
+	path = reference/FilmoraMCP-Server
+	url = https://github.com/SkieAdmin/FilmoraMCP-Server.git
